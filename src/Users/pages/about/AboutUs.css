@@ -1,0 +1,348 @@
+/* src/Users/pages/about/AboutUs.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1e293b;
+  line-height: 1.5;
+  background-color: #f8fafc;
+}
+
+/* Page Header - Clean and Simple */
+.page-header {
+  background: white;
+  padding: 48px 24px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+  margin-bottom: 48px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #0f3b0f;
+  margin-bottom: 12px;
+}
+
+.page-header p {
+  font-size: 16px;
+  color: #64748b;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* About Us Page */
+.about-page {
+  min-height: 60vh;
+  padding-bottom: 60px;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.about-section {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 48px;
+  border: 1px solid #e2e8f0;
+}
+
+.about-section h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #0f3b0f;
+  margin-bottom: 16px;
+}
+
+.about-section p {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.7;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* About Cards Grid */
+.about-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.about-card {
+  background: white;
+  padding: 32px 24px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.about-card:hover {
+  border-color: #119011;
+  box-shadow: 0 4px 12px rgba(17, 144, 17, 0.08);
+}
+
+.about-card h3 {
+  color: #119011;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.about-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Story Page - Clean Timeline */
+.story-page {
+  min-height: 60vh;
+  padding-bottom: 60px;
+}
+
+.story-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.story-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline-item {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  position: relative;
+  padding-left: 68px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 28px;
+  width: 8px;
+  height: 8px;
+  background: #119011;
+  border-radius: 50%;
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  left: 27px;
+  top: 44px;
+  bottom: -24px;
+  width: 2px;
+  background: #e2e8f0;
+}
+
+.timeline-item:last-child::after {
+  display: none;
+}
+
+.timeline-item h3 {
+  color: #0f3b0f;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Mission & Vision Page - Clean Cards */
+.mission-page {
+  min-height: 60vh;
+  padding-bottom: 60px;
+}
+
+.mission-vision-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.mission-card,
+.vision-card,
+.values-card {
+  background: white;
+  padding: 32px 28px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.mission-card:hover,
+.vision-card:hover,
+.values-card:hover {
+  border-color: #119011;
+}
+
+.mission-card h2,
+.vision-card h2,
+.values-card h2 {
+  color: #119011;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.mission-card p,
+.vision-card p {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.values-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.values-card li {
+  color: #475569;
+  font-size: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.values-card li:last-child {
+  border-bottom: none;
+}
+
+.values-card li::before {
+  content: "✓";
+  color: #119011;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Team Page - Clean Grid */
+.team-page {
+  min-height: 60vh;
+  padding-bottom: 60px;
+}
+
+.team-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.team-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.team-card:hover {
+  border-color: #119011;
+  box-shadow: 0 4px 12px rgba(17, 144, 17, 0.08);
+}
+
+.team-image {
+  height: 240px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.team-card h3 {
+  color: #0f3b0f;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 16px 16px 4px;
+}
+
+.team-card p {
+  color: #64748b;
+  font-size: 14px;
+  padding: 0 16px 16px;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 30px;
+  }
+  
+  .about-section {
+    padding: 28px;
+  }
+  
+  .about-section h2 {
+    font-size: 24px;
+  }
+  
+  .timeline-item {
+    padding: 20px 20px 20px 60px;
+  }
+  
+  .mission-vision-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header {
+    padding: 32px 16px;
+  }
+  
+  .page-header h1 {
+    font-size: 26px;
+  }
+  
+  .about-section {
+    padding: 24px;
+  }
+  
+  .about-links {
+    grid-template-columns: 1fr;
+  }
+  
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}

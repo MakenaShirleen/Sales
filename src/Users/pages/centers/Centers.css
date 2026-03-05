@@ -1,0 +1,132 @@
+/* src/Users/pages/centers/Centers.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.centers-page,
+.center-detail-page {
+  font-family: 'Inter', sans-serif;
+  color: #1e293b;
+  background-color: #f8fafc;
+  min-height: 60vh;
+  padding-bottom: 60px;
+}
+
+/* Centers Grid Page */
+.centers-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.center-card {
+  background: white;
+  padding: 32px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+.center-card:hover {
+  border-color: #119011;
+  box-shadow: 0 4px 12px rgba(17, 144, 17, 0.08);
+  transform: translateY(-2px);
+}
+
+.center-card h3 {
+  color: #119011;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.center-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Center Detail Page */
+.center-detail-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.center-info {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.center-info h2 {
+  color: #119011;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 24px 0 12px;
+}
+
+.center-info h2:first-of-type {
+  margin-top: 0;
+}
+
+.center-info p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.center-info ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 8px;
+}
+
+.center-info li {
+  color: #475569;
+  font-size: 15px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .centers-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .center-info {
+    padding: 28px;
+  }
+  
+  .center-info ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .center-info {
+    padding: 20px;
+  }
+  
+  .center-card {
+    padding: 24px 20px;
+  }
+}
